@@ -1,8 +1,8 @@
 An Area:
 
 * has a globally unique `id`
-* an `image` depiction
-* `contains` zero or more
-  * `id` of an `Area`
-  * a `position` in the `Area`
-  * a `size` in the `Area`
+* has an `image` depiction
+* `contains` zero or more records of the form:
+  * an `id` of an `Area`
+  * a `position` in the containing `Area`
+  * a `size` in the containing `Area`
