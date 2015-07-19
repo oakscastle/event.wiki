@@ -38,41 +38,27 @@ I want to go from an object like:
 ]
 ```
 
-To a set of pages like:
-
-`/areas/1`:
+To a page, `/area/1`, like:
 
 ```
 <html><body>
-<object data='/areas/1.svg' />
-</body></html>
-```
-
-`/areas/1.svg`:
-
-```
-<svg>
+<svg from='base.svg'>
   <!-- Contents of base.svg -->
   <a xlink:href='/areas/2'>
-    <image x='50' y='50' width='35' height='35' xlink:href='/areas/2.svg' />
+    <svg from='kitchen.svg' x='50' y='50' width='35' height='35'>
+      <!-- Contents of kitchen.svg -->
+    </svg>
   </a>
   <a xlink:href='/areas/3'>
-    <image x='150' y='150' width='45' height='45' xlink:href='/areas/3.svg' />
+    <svg from='den.svg' x='150' y='150' width='45' height='45'>
+      <!-- Contents of den.svg -->
+      <a xlink:href='/areas/4'>
+        <svg from='tv.svg' x='25' y='25' width='10' height='10'>
+          <!-- Contents of tv.svg -->
+        </svg>
+      </a>
+    </svg>
   </a>
 </svg>
+</body></html>
 ```
-
-`/areas/2.svg`: `kitchen.svg`
-
-`/areas/3.svg`:
-
-```
-<svg>
-  <!-- Contents of den.svg -->
-  <a xlink:href='/areas/4'>
-    <image x='25' y='25' width='10' height='10' xlink:href='/areas/4.svg' />
-  </a>
-</svg>
-```
-
-`/areas/4.svg`: `tv.svg`
