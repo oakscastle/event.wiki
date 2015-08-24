@@ -2,4 +2,4 @@ One aspect of the system is the capacity to create reservations. My ideal paymen
 
 Potentially pertinent variables are:
 
-* $A = \\{a_1, a_2, …, a_n\\}$: the set of reservable areas. For the purposes of this model, there are no composite areas, such as the Castle containing floors, or the floors containing rooms
+* $A = \{a_1, a_2, …, a_n\}$: the set of reservable areas. For the purposes of this model, there are no composite areas, such as the Castle containing floors, or the floors containing rooms
