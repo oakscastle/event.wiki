@@ -2,7 +2,7 @@ One aspect of the system is the capacity to create reservations. My ideal paymen
 
 Potentially pertinent variables are:
 
-* $A = \{a_1, a_2, …, a_n\}$: the set of reservable areas. For the purposes of this model, there are no composite areas, such as the Castle containing floors, or the floors containing rooms
+* $A = \\{a_1, a_2, …, a_n\\}$: the set of reservable areas. For the purposes of this model, there are no composite areas, such as the Castle containing floors, or the floors containing rooms
 * $D = \{d_i | d_i = d(a_i); d_i ∈ ℝ\}$: the relative desirability of an area
 * $U = \{u_i | 0 ≤ u_i ≤ 1\}$: the percentage of a day the area is expected to be reserved
 * $t_b$: the break even cost per year
@@ -21,7 +21,7 @@ If 15 areas are reserved on average 5 hours a day with a 20% profit, and there's
 * $t_y ≅ 365 × 75c = 27 375c$
 * $c_h = t_y / 27 375 = (1 + 1 / 5)t_b / 27 375 = 2t_b / 45 625$
 
-At a rate of $5 per hour, the break even price would be $91 250 with a 20% profit.
+At a rate of \$5 per hour, the break even price would be \$91 250 with a 20% profit.
 
 Ultimately, a system should be dynamically adjusting $d_i$ and $u_i$ based on how frequently an area is reserved.
 
