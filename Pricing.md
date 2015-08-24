@@ -2,8 +2,8 @@ One aspect of the system is the capacity to create reservations. My ideal paymen
 
 Potentially pertinent variables are:
 
-* $A = \{a_1, a_2, …, a_n\}$: the set of reservable areas. For the purposes of this model, there are no composite areas, such as the Castle containing floors, or the floors containing rooms
-* $D = \{d_i | d_i = d(a_i); d_i ∈ ℝ\}$: the relative desirability of an area
+* $A = \\\{a_1, a_2, …, a_n\\\}$: the set of reservable areas. For the purposes of this model, there are no composite areas, such as the Castle containing floors, or the floors containing rooms
+* $D = \\\{d_i | d_i = d(a_i); d_i ∈ ℝ\\\}$: the relative desirability of an area
 * $U = \{u_i | 0 ≤ u_i ≤ 1\}$: the percentage of a day the area is expected to be reserved
 * $t_b$: the break even cost per year
 * $c_h$: the base cost for a reservation per hour
