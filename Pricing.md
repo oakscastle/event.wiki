@@ -21,3 +21,8 @@ If 15 areas are reserved on average 5 hours a day with a 20% profit, and there's
 * $t_y ≅ 365 × 75c = 27 375c$
 * $c = t_y / 27 375 = (1 + 1 / 5)t_b / 27 375 = 2t_b / 45 625$
 
+At a rate of $5 per hour, the break even price would be $91 250 with a 20% profit.
+
+Ultimately, a system should be dynamically adjusting $d_i$ based on how frequently an area is reserved.
+
+I'd like to later add the quantity of previously reserved hours into the calculation, such that the price reduces with repeated usage.
