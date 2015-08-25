@@ -1,3 +1,5 @@
+*Note: GitHub doesn't render math in markdown. You can also [view the pretty form of this page](http://dhappy.org/.../bin/markdown+mathjax/?markdown=https://rawgit.com/wiki/oakscastle/event/Pricing.md).*
+
 One aspect of the system is the capacity to create reservations. My ideal payment system is pay-what-you-will with the system providing the user with a "fair price". The question is how that price should be computed.
 
 Potentially pertinent variables are:
